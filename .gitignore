@@ -23,3 +23,6 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# WordPress exports (contain account details)
+*.WordPress.*.xml

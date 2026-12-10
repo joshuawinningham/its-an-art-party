@@ -265,4 +265,4 @@ Individual and small group private in-home art lessons for children 4 and up wit
 After entering both services:
 1. Click **Publish** on each
 2. Delete or unpublish the old Pages (Kids Birthday Art Parties, Art Lessons)
-3. Test the REST API: `https://wordpress-961579-6054503.cloudwaysapps.com/wp-json/wp/v2/services`
+3. Test the REST API: `https://your-wordpress-site.example/wp-json/wp/v2/services`

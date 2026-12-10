@@ -11,8 +11,8 @@ This guide explains how to set up a **fresh WordPress installation** as a headle
 
 | Item | Value |
 |------|-------|
-| **WordPress Admin** | `https://wordpress-961579-6054503.cloudwaysapps.com/wp-admin` |
-| **REST API Base** | `https://wordpress-961579-6054503.cloudwaysapps.com/wp-json/wp/v2/` |
+| **WordPress Admin** | `https://your-wordpress-site.example/wp-admin` |
+| **REST API Base** | `https://your-wordpress-site.example/wp-json/wp/v2/` |
 | **Hosting** | Cloudways (Basic WordPress / Lightning Stack) |
 | **Plugin** | Secure Custom Fields (SCF) |
 | **Status** | ✅ Setup complete, Home Page migration automated |
@@ -628,8 +628,8 @@ Vercel Dashboard → Project → Settings → Environment Variables
 
 ## Testing the Setup
 
-1. **Test REST API**: Visit `https://wordpress-961579-6054503.cloudwaysapps.com/wp-json/wp/v2/posts` in your browser
-2. **Test Services**: Visit `https://wordpress-961579-6054503.cloudwaysapps.com/wp-json/wp/v2/services`
+1. **Test REST API**: Visit `https://your-wordpress-site.example/wp-json/wp/v2/posts` in your browser
+2. **Test Services**: Visit `https://your-wordpress-site.example/wp-json/wp/v2/services`
 3. **Test SCF fields**: Check that `acf` object appears in API responses (SCF uses the same `acf` key)
 4. **Test webhook**: Edit a post and verify Vercel triggers a new deployment
 
