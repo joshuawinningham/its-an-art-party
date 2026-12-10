@@ -23,7 +23,7 @@ This version came before the current itsanartparty.com, which is a Next.js multi
 
 The site was moved off an Elementor WordPress site.
 
-- `scripts/` holds the one-off Node scripts used for the move: reading the old site's XML export, creating pages and filling their fields through the WordPress REST API, moving images, and checking and cleaning up the results.
+- `scripts/` holds the one-off Node scripts used for the move: reading the old site's XML export (the export itself is not kept in the repo), creating pages and filling their fields through the WordPress REST API, moving images, and checking and cleaning up the results.
 - `docs/` holds the setup and content-entry guides, and the exported custom field group definitions (`*.json`) that can be imported into WordPress.
 
 ## Stack
